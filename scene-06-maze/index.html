@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабиринт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Пройди лабиринт, не касаясь стен!</h2>
+
+  <div class="maze">
+    <div class="start">Старт</div>
+    <div class="end">Финиш</div>
+
+    <!-- Внешние стены -->
+    <div class="wall" style="top:0; left:0; width:500px; height:10px;"></div>       <!-- верх -->
+    <div class="wall" style="top:0; left:0; width:10px; height:400px;"></div>       <!-- левый -->
+    <div class="wall" style="top:390px; left:0; width:500px; height:10px;"></div>   <!-- низ -->
+    <div class="wall" style="top:0; left:490px; width:10px; height:400px;"></div>   <!-- правый -->
+
+    <!-- Внутренние стены - НАСТОЯЩИЙ ЛАБИРИНТ -->
+    <!-- Горизонтальные стены (уже с проходами) -->
+    <div class="wall" style="top:40px; left:30px; width:100px; height:10px;"></div>
+    <div class="wall" style="top:40px; left:180px; width:240px; height:10px;"></div>
+    
+    <div class="wall" style="top:80px; left:30px; width:200px; height:10px;"></div>
+    <div class="wall" style="top:80px; left:280px; width:140px; height:10px;"></div>
+    
+    <div class="wall" style="top:120px; left:30px; width:120px; height:10px;"></div>
+    <div class="wall" style="top:120px; left:200px; width:100px; height:10px;"></div>
+    <div class="wall" style="top:120px; left:350px; width:100px; height:10px;"></div>
+    
+    <div class="wall" style="top:160px; left:80px; width:120px; height:10px;"></div>
+    <div class="wall" style="top:160px; left:250px; width:190px; height:10px;"></div>
+    
+    <div class="wall" style="top:200px; left:30px; width:100px; height:10px;"></div>
+    <div class="wall" style="top:200px; left:180px; width:150px; height:10px;"></div>
+    <div class="wall" style="top:200px; left:380px; width:60px; height:10px;"></div>
+    
+    <div class="wall" style="top:240px; left:150px; width:100px; height:10px;"></div>
+    <div class="wall" style="top:240px; left:300px; width:140px; height:10px;"></div>
+    
+    <div class="wall" style="top:280px; left:30px; width:90px; height:10px;"></div>
+    <div class="wall" style="top:280px; left:170px; width:120px; height:10px;"></div>
+    <div class="wall" style="top:280px; left:340px; width:100px; height:10px;"></div>
+    
+    <div class="wall" style="top:320px; left:50px; width:100px; height:10px;"></div>
+    <div class="wall" style="top:320px; left:200px; width:150px; height:10px;"></div>
+    <div class="wall" style="top:320px; left:400px; width:40px; height:10px;"></div>
+    
+    <div class="wall" style="top:360px; left:30px; width:80px; height:10px;"></div>
+    <div class="wall" style="top:360px; left:160px; width:180px; height:10px;"></div>
+    <div class="wall" style="top:360px; left:390px; width:50px; height:10px;"></div>
+    
+    <!-- Вертикальные стены (уже с проходами) -->
+    <div class="wall" style="top:30px; left:40px; width:10px; height:50px;"></div>
+    <div class="wall" style="top:120px; left:40px; width:10px; height:80px;"></div>
+    
+    <div class="wall" style="top:30px; left:80px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:150px; left:80px; width:10px; height:90px;"></div>
+    
+    <div class="wall" style="top:30px; left:120px; width:10px; height:50px;"></div>
+    <div class="wall" style="top:120px; left:120px; width:10px; height:80px;"></div>
+    
+    <div class="wall" style="top:30px; left:160px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:150px; left:160px; width:10px; height:90px;"></div>
+    <div class="wall" style="top:280px; left:160px; width:10px; height:80px;"></div>
+    
+    <div class="wall" style="top:30px; left:200px; width:10px; height:100px;"></div>
+    <div class="wall" style="top:170px; left:200px; width:10px; height:60px;"></div>
+    <div class="wall" style="top:280px; left:200px; width:10px; height:80px;"></div>
+    
+    <div class="wall" style="top:30px; left:240px; width:10px; height:50px;"></div>
+    <div class="wall" style="top:120px; left:240px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:250px; left:240px; width:10px; height:70px;"></div>
+    
+    <div class="wall" style="top:30px; left:280px; width:10px; height:50px;"></div>
+    <div class="wall" style="top:120px; left:280px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:250px; left:280px; width:10px; height:70px;"></div>
+    
+    <div class="wall" style="top:30px; left:320px; width:10px; height:150px;"></div>
+    <div class="wall" style="top:220px; left:320px; width:10px; height:100px;"></div>
+    
+    <div class="wall" style="top:30px; left:360px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:150px; left:360px; width:10px; height:100px;"></div>
+    <div class="wall" style="top:290px; left:360px; width:10px; height:70px;"></div>
+    
+    <div class="wall" style="top:30px; left:400px; width:10px; height:100px;"></div>
+    <div class="wall" style="top:170px; left:400px; width:10px; height:80px;"></div>
+    <div class="wall" style="top:290px; left:400px; width:10px; height:70px;"></div>
+    
+    <div class="wall" style="top:30px; left:440px; width:10px; height:120px;"></div>
+    <div class="wall" style="top:190px; left:440px; width:10px; height:100px;"></div>
+    <div class="wall" style="top:330px; left:440px; width:10px; height:20px;"></div>
+  </div>
+
+  <p id="msg"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>

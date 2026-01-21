@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  overflow: hidden;
+}
+
+#container {
+  max-width: 600px;
+}
+
+#title {
+  font-size: 3em;
+  color: #f1c40f;
+}
+
+#msg {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+#qr-text {
+  margin-top: 20px;
+  font-size: 1.2em;
+}
+
+#qr-code {
+  width: 200px;
+  margin-top: 10px;
+}
+
+/* Падающие сердца */
+.heart {
+  position: absolute;
+  font-size: 30px;
+  animation: fall 3s linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-50px) scale(1); opacity:1; }
+  100% { transform: translateY(500px) scale(1.5); opacity:0; }
+}
